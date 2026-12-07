@@ -1,0 +1,157 @@
+/* =========================================================
+   ALT SAYFALAR İÇİN HERO (Kataloglar, Kariyer vb.)
+   ========================================================= */
+.page-hero {
+    height: 40vh; /* Ana sayfa gibi tam ekran değil, kısa bir başlık alanı */
+    min-height: 300px;
+    background: url("media/bg.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: var(--white);
+    padding-top: 80px; /* Navbar'ın altına inmesi için */
+}
+
+.catalogs-hero {
+    background: url("media/bg.webp") center/cover no-repeat; /* Varsa başka bg kullanabilirsin */
+}
+
+.page-hero .hero-content {
+    text-align: center;
+    z-index: 10;
+}
+
+.page-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+    line-height: 45px;
+}
+
+.page-hero h1::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: var(--accent-blue);
+    border-radius: 2px;
+}
+
+/* =========================================================
+   KATALOGLAR SAYFASI (GRID VE KARTLAR)
+   ========================================================= */
+.catalogs-section {
+    padding: 80px 0;
+    background: var(--light-bg);
+}
+
+.catalog-category {
+    margin-bottom: 60px;
+}
+
+.catalog-category h3 {
+    font-size: 1.5rem;
+    color: var(--dark-blue);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 2px solid rgba(0, 31, 63, 0.1);
+    padding-bottom: 10px;
+}
+
+.catalog-category h3 i {
+    color: var(--accent-blue);
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.catalog-card {
+    background: var(--white);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eaeaea;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.catalog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    border-color: var(--accent-blue);
+}
+
+.catalog-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(0, 168, 232, 0.1);
+    color: var(--accent-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    transition: var(--transition);
+}
+
+.catalog-card:hover .catalog-icon {
+    background: var(--accent-blue);
+    color: var(--white);
+    transform: scale(1.1);
+}
+
+.catalog-card h4 {
+    color: var(--dark-blue);
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.catalog-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 30px;
+    flex-grow: 1; /* İçeriği uzatıp butonları hizalamak için */
+}
+
+.btn-download {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.btn-download:hover i {
+    transform: translateY(3px); /* İndirme ikonuna küçük bir hareket */
+}
+
+
+
+
+
+
+
+
+
+#mobile-menu {
+    margin-right: 43px;
+}
+.nav-links.menu-open{display:flex!important;flex-direction:column;gap:14px}
+.lang-wrapper a{display:inline-block;padding:5px 8px}
+.btn-download[aria-disabled="true"]{opacity:.65;cursor:not-allowed}

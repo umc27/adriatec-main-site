@@ -1,0 +1,27 @@
+# Local deployment and private configuration
+.env
+.env.*
+!.env.example
+.secrets/
+.private/
+.deploy/
+*.log
+
+# Local backups and archives
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*.old
+/backup/
+/back/
+/ai upgrade/
+
+# Host-only third-party catalogue PDFs (remain on production hosting)
+/kataloglar/*.pdf
+
+# Operating-system / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
