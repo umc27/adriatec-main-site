@@ -102,3 +102,4 @@
 
 .nav.nav-static{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .nav.nav-static>a{font-size:12px}
+.footer-brand img[src$="adriatec-logo.png"]{filter:brightness(0) invert(1)}
